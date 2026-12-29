@@ -1,0 +1,17 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 模型权重与大数据文件（切勿上传）
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+
+# 本地配置与密钥
+.env
+.vscode/
