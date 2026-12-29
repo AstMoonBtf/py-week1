@@ -13,6 +13,7 @@ py-week1/
 ## 已完成打卡
 
 - [x] `python/day1_hello.py`：基础语法、循环与 `range`（九九乘法表、素数判断）
+- [x] `python/day2_containers.py`：列表切片、字典计数与 `sorted + lambda` 排序（回文串、词频统计）
 
 ## 本地运行环境
 
