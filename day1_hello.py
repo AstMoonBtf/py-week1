@@ -31,9 +31,21 @@ print("1~5 的平方：", squares)
 
 # 练习 1：打印九九乘法表（提示：print(..., end="\t") 可以不换行，用制表符隔开）
 def print_multiplication_table():
-    pass  # TODO: 删掉 pass，写你的代码
+    for i in range(1, 10):
+        for j in range(1,i+1):
+            print(f"{j}*{i}={i*j}", end="\t")
+        print()
+
+print_multiplication_table()
 
 
 # 练习 2：判断一个正整数 n 是否为素数，返回 True 或 False
 def is_prime(n: int) -> bool:
-    pass  # TODO: 删掉 pass，写你的代码
+    if n < 2:
+        return False
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+print(is_prime(1))  # True")
